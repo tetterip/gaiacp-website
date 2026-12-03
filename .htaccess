@@ -1,4 +1,4 @@
-# gaiacp.digital on Apache (Plesk). Plain static files: nothing here runs code.
+# gaiacp.digital on Apache (Plesk). Static files, except stats/*.php: GaiaCP's usage statistics (PHP 8.1+ with pdo_sqlite).
 
 Options -Indexes
 DirectoryIndex index.html
@@ -13,6 +13,10 @@ DirectoryIndex index.html
 
     # Repository files are not part of the site
     RewriteRule ^(README\.md|LICENSE|\.git.*)$ - [R=404,L]
+
+    # Usage statistics: only the receiver and the public totals run; the shared code is not a page
+    RewriteRule ^stats/lib\.php$ - [R=404,L]
+    RewriteRule ^(?!stats/(ping|summary)\.php$).*\.php$ - [R=404,L]
 </IfModule>
 
 ErrorDocument 404 /404.html

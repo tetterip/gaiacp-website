@@ -307,3 +307,24 @@ main.hero .actions { justify-content: center; }
     html { scroll-behavior: auto; }
     .btn, .card-link, .card-link::after { transition: none; }
 }
+
+/* Usage statistics (/stats/, assets/stats.js): totals, then one card per question with plain bars */
+
+.stats { padding-bottom: 96px; }
+.stat-totals { display: flex; flex-wrap: wrap; gap: 16px 56px; margin: 0 0 8px; }
+.stat-total { margin: 0; display: flex; align-items: baseline; gap: 12px; }
+.stat-total b { font: 600 clamp(2.6rem, 6vw, 3.6rem)/1 var(--serif); font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+.stat-total span { color: var(--ink-soft); }
+.stats .note { color: var(--muted); font-size: .95rem; margin: 0 0 36px; }
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+.stat-card { padding: 20px 22px; }
+.stat-card h3 { font-size: 1.05rem; margin-bottom: 14px; }
+.bars { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.bars li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; font-size: .92rem; }
+.bar-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar-value { font-variant-numeric: tabular-nums; color: var(--ink-soft); }
+.bar { grid-column: 1 / -1; height: 6px; border-radius: 3px; background: var(--soft); position: relative; overflow: hidden; }
+.bar::after { content: ""; position: absolute; inset: 0 auto 0 0; width: var(--share, 0%); background: var(--accent); border-radius: 3px; }
+.bars-empty { color: var(--muted); }
+.stat-about { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); max-width: 46em; }
+.stat-about p { color: var(--ink-soft); }
