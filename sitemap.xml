@@ -10,4 +10,14 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://gaiacp.digital/"/>
         <xhtml:link rel="alternate" hreflang="el" href="https://gaiacp.digital/el/"/>
     </url>
+    <url>
+        <loc>https://gaiacp.digital/stats/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gaiacp.digital/stats/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://gaiacp.digital/el/stats/"/>
+    </url>
+    <url>
+        <loc>https://gaiacp.digital/el/stats/</loc>
+        <xhtml:link rel="alternate" hreflang="en" href="https://gaiacp.digital/stats/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://gaiacp.digital/el/stats/"/>
+    </url>
 </urlset>

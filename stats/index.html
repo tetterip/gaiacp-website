@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GaiaCP usage statistics</title>
+<meta name="description" content="How many GaiaCP installs are active, and which versions, countries, languages and plugins they use. Anonymous numbers, shared by the installs that agreed.">
+<link rel="canonical" href="https://gaiacp.digital/stats/">
+<link rel="alternate" hreflang="en" href="https://gaiacp.digital/stats/">
+<link rel="alternate" hreflang="el" href="https://gaiacp.digital/el/stats/">
+<link rel="alternate" hreflang="x-default" href="https://gaiacp.digital/stats/">
+<meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GaiaCP usage statistics">
+<meta property="og:description" content="How many GaiaCP installs are active, and which versions, countries, languages and plugins they use. Anonymous numbers, shared by the installs that agreed.">
+<meta property="og:url" content="https://gaiacp.digital/stats/">
+<meta property="og:image" content="https://gaiacp.digital/assets/img/social.png">
+<link rel="icon" href="/assets/img/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/site.js" defer></script>
+<script src="/assets/stats.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+    <div class="wrap">
+        <a class="brand" href="/" aria-label="GaiaCP home">
+            <img class="logo-light" src="/assets/img/logo.svg" alt="GaiaCP" width="120" height="30">
+        </a>
+        <nav class="nav" aria-label="Sections">
+            <a href="/#features">Features</a>
+            <a href="/#install">Install</a>
+            <a href="https://plugins.gaiacp.digital">Plugins</a>
+            <a href="https://github.com/tetterip/GaiaCP/blob/main/docs/admin-guide/README.md">Docs</a>
+        </nav>
+        <div class="top-end">
+            <a class="lang" href="/el/stats/" hreflang="el" lang="el">Ελληνικά</a>
+            <a class="btn btn-ghost btn-small btn-star" href="https://github.com/tetterip/GaiaCP">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+                <span class="label">Star</span>
+                <span class="count" data-stars></span>
+            </a>
+        </div>
+    </div>
+</header>
+
+<main id="main">
+
+<section class="section stats" id="stats" data-stats data-other="Other" data-none="Nothing to show yet." data-error="The statistics could not be loaded. Please try again later." data-installs-one=":n install" data-installs-many=":n installs" data-updated="Updated :date. Installs that sent in the last :days days.">
+    <div class="wrap">
+        <div class="section-head">
+            <span class="eyebrow">Usage statistics</span>
+            <h2>GaiaCP <em>in use</em></h2>
+            <p>Anonymous numbers from the GaiaCP installs that chose to share them, once a week. They help decide where the work goes, and anyone can see them.</p>
+        </div>
+
+        <div class="stat-totals">
+            <p class="stat-total"><b data-total="active">–</b> <span>active installs</span></p>
+            <p class="stat-total"><b data-total="new">–</b> <span>new in the last 30 days</span></p>
+        </div>
+        <p class="note" data-status>Loading…</p>
+
+        <div class="stat-grid">
+            <article class="card stat-card">
+                <h3>Versions</h3>
+                <ol class="bars" data-list="versions"></ol>
+            </article>
+            <article class="card stat-card">
+                <h3>Countries</h3>
+                <ol class="bars" data-list="countries"></ol>
+            </article>
+            <article class="card stat-card">
+                <h3>Panel languages</h3>
+                <ol class="bars" data-list="languages"></ol>
+            </article>
+            <article class="card stat-card">
+                <h3>Bundled plugins that are on</h3>
+                <ol class="bars" data-list="plugins"></ol>
+            </article>
+            <article class="card stat-card">
+                <h3>Clients per install</h3>
+                <ol class="bars" data-list="clients"></ol>
+            </article>
+            <article class="card stat-card">
+                <h3>Active services per install</h3>
+                <ol class="bars" data-list="services"></ol>
+            </article>
+            <article class="card stat-card">
+                <h3>Servers per install</h3>
+                <ol class="bars" data-list="servers"></ol>
+            </article>
+            <article class="card stat-card">
+                <h3>Currencies</h3>
+                <ol class="bars" data-list="currencies"></ol>
+            </article>
+            <article class="card stat-card">
+                <h3>PHP</h3>
+                <ol class="bars" data-list="php"></ol>
+            </article>
+            <article class="card stat-card">
+                <h3>Databases</h3>
+                <ol class="bars" data-list="databases"></ol>
+            </article>
+        </div>
+
+        <div class="stat-about">
+            <h3>How the numbers are collected</h3>
+            <p>Settings → System → Usage statistics in GaiaCP sends them once a week, only when an admin agreed: the installer asks, and older installs ask once in What's new. The admin sees exactly what is sent, and can turn it off at any time.</p>
+            <p>Each install sends a random ID (only to count it once), the GaiaCP, PHP and database versions, its language, country and currency, the bundled plugins that are on, and how many clients, active services and servers it has as ranges, such as 11-50. Never a domain, address, email, name or amount. No IP address is stored.</p>
+            <p>A value shared by fewer than five installs is counted under Other, and a plugin on fewer than five is left out. Installs that stop sending are removed after 90 days. The code that receives and counts them is <a href="https://github.com/tetterip/gaiacp-website/tree/main/stats">on GitHub</a>.</p>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="foot">
+    <div class="wrap">
+        <div class="about">
+            <img class="logo-light" src="/assets/img/logo.svg" alt="GaiaCP" width="104" height="26">
+            <p>Open source billing and provisioning for small hosting businesses. GPL-3.0-or-later, provided without warranty.</p>
+        </div>
+        <div>
+            <h4>Product</h4>
+            <ul>
+                <li><a href="https://demo.gaiacp.digital/admin">Live demo</a></li>
+                <li><a href="https://github.com/tetterip/GaiaCP/releases">Releases</a></li>
+                <li><a href="https://github.com/tetterip/GaiaCP/blob/main/CHANGELOG.md">Changelog</a></li>
+                <li><a href="https://github.com/tetterip/GaiaCP/blob/main/docs/features.md">All features</a></li>
+                <li><a href="https://plugins.gaiacp.digital">Plugins</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Docs</h4>
+            <ul>
+                <li><a href="https://github.com/tetterip/GaiaCP/blob/main/docs/installation.md">Installation</a></li>
+                <li><a href="https://github.com/tetterip/GaiaCP/blob/main/docs/docker.md">Docker</a></li>
+                <li><a href="https://github.com/tetterip/GaiaCP/blob/main/docs/admin-guide/README.md">Admin guide</a></li>
+                <li><a href="https://github.com/tetterip/GaiaCP/blob/main/docs/using-the-api.md">REST API</a></li>
+                <li><a href="https://github.com/tetterip/GaiaCP/blob/main/docs/writing-plugins.md">Writing plugins</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Project</h4>
+            <ul>
+                <li><a href="https://github.com/tetterip/GaiaCP">GitHub</a></li>
+                <li><a href="https://github.com/tetterip/GaiaCP/issues">Issues</a></li>
+                <li><a href="https://github.com/tetterip/GaiaCP/blob/main/CONTRIBUTING.md">Contributing</a></li>
+                <li><a href="https://github.com/tetterip/GaiaCP/blob/main/SECURITY.md">Security</a></li>
+                <li><a href="/stats/">Usage statistics</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
